@@ -37,3 +37,6 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Gerados: instale ou compile para recriar
+.idea/
